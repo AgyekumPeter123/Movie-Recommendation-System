@@ -695,7 +695,13 @@ def main_app():
         """, unsafe_allow_html=True)
 
         # 2. User Info & Logout
-        st.success(f"👤 **{st.session_state.username}**")
+        st.markdown(f"""
+    <div style="background-color: #1e7d32; color: white !important;
+                padding: 12px; border-radius: 8px; font-weight: 700;
+                margin-bottom: 10px;">
+        <span style="color: white !important;">👤 {st.session_state.username}</span>
+    </div>
+""", unsafe_allow_html=True)
         if st.button("🚪 Logout", use_container_width=True):
             st.session_state.logged_in = False
             st.session_state.username = None
