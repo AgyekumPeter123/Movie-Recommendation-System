@@ -610,7 +610,7 @@ def main_app():
             
         st.divider()
         
-        export_string = f"History Export (G15 SOLUTION)\n\nMovie Searched: {selected_movie}\nDate: {date}\n\nRecommendations:\n{display_text}"
+        export_string = f"History Export (DAGYES SOLUTION)\n\nMovie Searched: {selected_movie}\nDate: {date}\n\nRecommendations:\n{display_text}"
         
         st.download_button(
             label="💾 Download Record",
@@ -751,18 +751,16 @@ def main_app():
         st.divider()
 
         # 6. Team & About
-        with st.expander("👥 Meet the Team"):
+        with st.expander("👥 Meet the Developer"):
             team = [
-                "1. Agyemang Afriyie Abigail", "2. Sarfo Collins", "3. Menlah Keziah",
-                "4. Oteng Francis Kofi", "5. Ansu Kwakye Ameyaw Emmanuel", "6. Okae Godwin",
-                "7. Abrafi Selina", "8. Awuye Philip Kwame Dzifa", "9. Mensah Hannah",
+                "1. Peter Agyekum",
             ]
             for member in team:
                 st.write(member)
 
         with st.expander("ℹ️ Details"):
-            st.write("**Group 15**")
-            st.write("Course: **Modern Trends**")
+            st.write("****")
+            st.write("Course: **ONLINE ML AND AI**")
             st.write("Title: **Machine Learning And AI**")
             st.write("Sponsor: **Dagyes (Hosting and Tech Guidance)**")
 
