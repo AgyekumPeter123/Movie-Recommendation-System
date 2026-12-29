@@ -610,7 +610,7 @@ def main_app():
             
         st.divider()
         
-        export_string = f"History Export (DAGYES SOLUTION)\n\nMovie Searched: {selected_movie}\nDate: {date}\n\nRecommendations:\n{display_text}"
+        export_string = f"History Export (AI RECOMMENDATION)\n\nMovie Searched: {selected_movie}\nDate: {date}\n\nRecommendations:\n{display_text}"
         
         st.download_button(
             label="💾 Download Record",
@@ -690,7 +690,7 @@ def main_app():
                         padding: 10px; border: 2px solid #FF4B4B; border-radius: 15px;
                         background: rgba(255, 75, 75, 0.1); backdrop-filter: blur(5px);
                         margin-bottom: 20px; color: black;">
-                G15 SOLUTION
+                AI SOLUTION
             </div>
         """, unsafe_allow_html=True)
 
