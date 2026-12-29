@@ -366,9 +366,9 @@ def login_page():
             <script>
             const phrases = [
                 "YOUR BEST AI MOVIE RECOMMENDER",
-                "BY GROUP 15 IT LEVEL 400, C CLASS",
-                "PROUDLY SPONSORED BY DAGYES",
-                "PURPOSELY FOR MODERN TRENDS PRESENTATION"
+                "FOR ACADEMICS PURPOSE",
+                "PROUDLY SPONSORED BY PETER",
+                "PURPOSELY FOR ML AND AI PRESENTATION"
             ];
 
             let i = 0;
@@ -753,16 +753,15 @@ def main_app():
         # 6. Team & About
         with st.expander("👥 Meet the Developer"):
             team = [
-                "1. Peter Agyekum",
+                "Peter Agyekum",
             ]
             for member in team:
                 st.write(member)
 
         with st.expander("ℹ️ Details"):
-            st.write("****")
+            st.write("**YOUR PATH TO BEST MOVIES**")
             st.write("Course: **ONLINE ML AND AI**")
             st.write("Title: **Machine Learning And AI**")
-            st.write("Sponsor: **Dagyes (Hosting and Tech Guidance)**")
 
         st.divider()
 
@@ -808,7 +807,7 @@ def main_app():
             height: 60px;
         }}
         header[data-testid="stHeader"]::after {{
-            content: 'G15 SOLUTION';
+            content: 'AI RECOMMENDER';
             color: white;
             font-size: 20px;
             font-weight: 900;
@@ -1096,7 +1095,7 @@ def main_app():
         st.markdown("---")
         st.header("📥 Quick Export")
         
-        export_text = f"G15 SOLUTION Recommendations\nSource: {st.session_state.selected_movie_name}\n\n"
+        export_text = f"AI RECOMMENDATIONS\nSource: {st.session_state.selected_movie_name}\n\n"
         for i, m in enumerate(st.session_state.recommendations, 1):
             export_text += f"{i}. {m['title']}\n"
             if m['info']:
@@ -1108,7 +1107,7 @@ def main_app():
     # --- 2. NEW FEATURE: FOOTER ---
     st.markdown(f"""
     <div class="footer">
-        © 2026 <b>Group 15</b> | Powered by G15 IT LEVEL 400 C, Proudly Sponsored By Dagyes(Hosting and Tech Guidance) <br>
+        © 2026 <b>ML and AI Application</b> | Powered by Peter Agyekum, Proudly Sponsored By Streamlit(Hosting) <br>
         <i>"Connecting you to the stories you love."</i>
     </div>
     """, unsafe_allow_html=True)
