@@ -26,7 +26,7 @@ except ImportError:
 
 # --- PAGE CONFIG ---
 st.set_page_config(
-    page_title="GROUP 15 - Movie Recommender",
+    page_title="AI - Movie Recommender",
     layout="wide",
     page_icon="🎥"
 )
@@ -74,7 +74,7 @@ def send_otp_email(receiver_email, otp):
         msg = MIMEMultipart()
         msg['From'] = SENDER_EMAIL
         msg['To'] = receiver_email
-        msg['Subject'] = "🔐 G15 SOLUTION: Password Reset OTP"
+        msg['Subject'] = "🔐 AI SOLUTION: Password Reset OTP"
 
         body = f"""
         <html>
